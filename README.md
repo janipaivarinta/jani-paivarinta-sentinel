@@ -1,5 +1,7 @@
 # Jani Päivärinta Sentinel
 
+![Sentinel’s macOS menu bar and LawfulRAT scan details](docs/sentinel-github-preview.png)
+
 Sentinel is a native macOS menu bar app that checks for known LawfulRAT
 indicators. It scans at launch, after wake, and every 15 minutes while running.
 The interface follows the macOS language preference, with Finnish and English
